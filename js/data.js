@@ -1,0 +1,98 @@
+window.SITE_DATA = {
+  categories: ["Todos", "Organização", "Decoração", "Protótipos", "Miniaturas"],
+  examples: [
+    {
+      title: "Suporte para controles",
+      category: "Organização",
+      material: "PLA",
+      time: "4h",
+      description: "Organizador compacto para mesa ou estante.",
+      accent: "coral",
+    },
+    {
+      title: "Vaso geométrico",
+      category: "Decoração",
+      material: "PLA",
+      time: "6h",
+      description: "Peça decorativa com textura em camadas.",
+      accent: "teal",
+    },
+    {
+      title: "Caixa de teste",
+      category: "Protótipos",
+      material: "PETG",
+      time: "3h",
+      description: "Encaixe funcional para validação de medida.",
+      accent: "sand",
+    },
+    {
+      title: "Miniatura de personagem",
+      category: "Miniaturas",
+      material: "PLA",
+      time: "8h",
+      description: "Detalhes pequenos e acabamento suave.",
+      accent: "violet",
+    },
+    {
+      title: "Gancho de parede",
+      category: "Organização",
+      material: "PETG",
+      time: "2h",
+      description: "Suporte simples para uso cotidiano.",
+      accent: "teal",
+    },
+    {
+      title: "Marcador de plantas",
+      category: "Decoração",
+      material: "PLA",
+      time: "1h",
+      description: "Peça leve com nome personalizado.",
+      accent: "coral",
+    },
+  ],
+  recommendations: [
+    {
+      name: "Bambu Studio",
+      type: "Editor e busca de modelos",
+      description:
+        "Aplicativo da Bambu Lab para localizar modelos e preparar impressões.",
+      url: "https://bambulab.com/en/download/studio",
+    },
+    {
+      name: "Printables",
+      type: "Site de modelos",
+      description: "Catálogo amplo de modelos gratuitos e pagos.",
+      url: "https://www.printables.com/",
+    },
+    {
+      name: "Thingiverse",
+      type: "Site de modelos",
+      description: "Comunidade com milhares de arquivos para download.",
+      url: "https://www.thingiverse.com/",
+    },
+    {
+      name: "Tinkercad",
+      type: "Editor simples",
+      description: "Modelagem em bloco direto no navegador.",
+      url: "https://www.tinkercad.com/",
+    },
+    {
+      name: "SketchUp for Web",
+      type: "Editor simples",
+      description: "Criação de formas e objetos 3D no navegador.",
+      url: "https://app.sketchup.com/",
+    },
+    {
+      name: "Blender",
+      type: "Editor avançado",
+      description: "Modelagem, escultura e animação 3D completas.",
+      url: "https://www.blender.org/",
+    },
+    {
+      name: "FreeCAD",
+      type: "Editor avançado",
+      description: "Modelagem paramétrica para peças técnicas.",
+      url: "https://www.freecad.org/",
+    },
+  ],
+};
